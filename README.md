@@ -2,7 +2,7 @@
 
 CIMILab builds next-generation machine intelligence and computational systems for data-driven insights, intelligent decision-making, and real-world impact.
 
-[Lab Website](https://your-lab-website.example) | [Publications](https://your-google-scholar-or-publications-page.example) | [Open Positions](https://your-open-positions-page.example) | [Contact](mailto:your-lab-email@example.com)
+[Lab Website](#) | [Publications](#) | [Open Positions](#) | [Contact](#)
 
 ![Research Focus](https://img.shields.io/badge/Focus-AI%20for%20Real--World%20Impact-1f6feb)
 ![Open Science](https://img.shields.io/badge/Open%20Science-Reproducible%20Research-2ea44f)
@@ -66,7 +66,7 @@ We welcome collaborations with academic groups, clinical and industrial partners
 - Industry collaboration: applied research pilots and translational deployments.
 - Open-source contribution: issue triage, documentation, models, and tooling.
 
-For collaboration proposals, contact: your-lab-email@example.com
+For collaboration proposals, contact: deycimilab@gmail.com
 
 ## Opportunities
 
