@@ -2,7 +2,7 @@
 
 CIMILab builds next-generation machine intelligence and computational systems for data-driven insights, intelligent decision-making, and real-world impact.
 
-[Lab Website](#) | [Publications](#) | [Open Positions](#) | [Contact](#)
+[Lab Website](https://pronad1.github.io/CIMILab/index.html) | [Publications](#) | [Open Positions](#) | [Contact](#)
 
 ![Research Focus](https://img.shields.io/badge/Focus-AI%20for%20Real--World%20Impact-1f6feb)
 ![Open Science](https://img.shields.io/badge/Open%20Science-Reproducible%20Research-2ea44f)
