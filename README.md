@@ -28,16 +28,6 @@ Our work spans fundamental methods, benchmark-driven evaluation, and deployable 
 - Human-centered AI with interpretability and human-in-the-loop feedback.
 - Benchmarking and evaluation frameworks for reliable model comparison.
 
-## Flagship Repositories
-
-| Project | Scope | Status | Links |
-|---|---|---|---|
-| DSANet-ISLES | Interpretable multi-architecture ensemble for stroke lesion segmentation | Active | Repo, Paper, Demo |
-| CIMILab-Bench | Unified benchmark and evaluation toolkit for lab models | Planned | Repo, Docs |
-| CIMILab-DataOps | Reproducible preprocessing and experiment tracking pipelines | Active | Repo, Docs |
-| CIMILab-Deploy | Deployment templates for inference, monitoring, and reporting | Planned | Repo, Docs |
-
-Replace each project row with your actual repository and publication links.
 
 ## Publications and Outputs
 
